@@ -1,0 +1,27 @@
+{
+  "game": "50 Cent: Blood on the Sand",
+  "system": "Xbox 360",
+  "type": "decomp",
+  "project": "fiftycent_x360_remix",
+  "status": "exploring",
+  "approach": "Recover readable source and compare compiled functions against the original program.",
+  "notes": "Snapshot 2026-12-14: 65,236/142,729 rows marked matched; 3,872,472/20,970,500 recorded bytes (18.47%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "x-draft-version": "v1.02",
+  "x-publication-approved": true,
+  "x-disposition": "published",
+  "original": {
+    "region": "USA, Europe"
+  },
+  "x-board-progress": {
+    "captured_utc": "2026-12-14T06:39:30.478505+00:00",
+    "functions": 142729,
+    "matched_functions": 65236,
+    "bytes": 20970500,
+    "matched_bytes": 3872472,
+    "unknown_or_invalid_sizes": 0,
+    "missing_addresses": 0,
+    "matched_with_nonzero_best_score": 1566,
+    "matched_without_source": 0
+  }
+}
