@@ -5,7 +5,7 @@
   "project": "fiftycent_x360_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 65,236/142,729 rows marked matched; 3,872,472/20,970,500 recorded bytes (18.47%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
+  "notes": "Snapshot 2026-12-19: 84,680/142,729 rows marked matched; 5,386,760/20,970,500 recorded bytes (25.69%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
   "$schema": "https://recomp.fyi/schema/v1.json",
   "x-draft-version": "v1.02",
   "x-publication-approved": true,
@@ -14,11 +14,11 @@
     "region": "USA, Europe"
   },
   "x-board-progress": {
-    "captured_utc": "2026-12-14T06:39:30.478505+00:00",
+    "captured_utc": "2026-12-19T03:21:44.068835+00:00",
     "functions": 142729,
-    "matched_functions": 65236,
+    "matched_functions": 84680,
     "bytes": 20970500,
-    "matched_bytes": 3872472,
+    "matched_bytes": 5386760,
     "unknown_or_invalid_sizes": 0,
     "missing_addresses": 0,
     "matched_with_nonzero_best_score": 1566,
